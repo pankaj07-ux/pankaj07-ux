@@ -83,9 +83,10 @@ class PankajSah:
 
 | Project | What it is |
 |---|---|
-| **Sangeet** | Advanced Discord music bot with smooth music controls and server-friendly features |
-| **Guild TCP** | TCP and Free Fire automation project with abnormal characteristic features |
-| **Data Fetching API** | API for fetching data and collecting useful information from different sources |
+| **[Origin X Devs](https://origin-x-devs.pages.dev/)** | Official product catalog featuring Free Fire APIs, automation bots, source codes, and developer tools |
+| **[Princess Bot](https://princessbot.online/)** | Discord and Free Fire automation bot with interactive tools and server-friendly features |
+| **[Pankaj Portfolio](https://pankaj-ux.pages.dev)** | Personal developer portfolio showcasing sleek web applications and desktop systems |
+| **[Origin Topup](https://origintopup.shop)** | Free Fire diamond top-up, memberships, and automated game services store in Nepal |
 
 </div>
 
